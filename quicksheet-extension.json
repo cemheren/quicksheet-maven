@@ -1,0 +1,10 @@
+{
+  "name": "quicksheet-maven",
+  "version": "1.0.0",
+  "description": "Maven Central package lookup — version, downloads, license, description",
+  "author": "cemheren",
+  "prefix": "mvn",
+  "entry": "dotnet run --project QuickSheetMaven/QuickSheetMaven.csproj",
+  "width": 1,
+  "height": 12
+}
